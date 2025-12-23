@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Book/Folder -->
+  <rect x="8" y="16" width="36" height="40" rx="2" fill="#4A90E2" stroke="#2E5C8A" stroke-width="2"/>
+  <rect x="8" y="16" width="36" height="8" rx="2" fill="#357ABD"/>
+
+  <!-- Pages indication -->
+  <line x1="14" y1="30" x2="38" y2="30" stroke="#E8F4FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="14" y1="36" x2="35" y2="36" stroke="#E8F4FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="14" y1="42" x2="38" y2="42" stroke="#E8F4FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="14" y1="48" x2="32" y2="48" stroke="#E8F4FF" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Chain link symbol (symlink) -->
+  <!-- Left link -->
+  <path d="M 38 22 Q 38 18 42 18 L 46 18 Q 50 18 50 22 L 50 26 Q 50 30 46 30 L 44 30"
+        fill="none" stroke="#FF9500" stroke-width="3" stroke-linecap="round"/>
+  <!-- Right link -->
+  <path d="M 48 30 L 50 30 Q 54 30 54 34 L 54 38 Q 54 42 50 42 L 46 42 Q 42 42 42 38"
+        fill="none" stroke="#FF9500" stroke-width="3" stroke-linecap="round"/>
+  <!-- Connection between links -->
+  <line x1="44" y1="26" x2="48" y2="34" stroke="#FF9500" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Highlight circle on chain -->
+  <circle cx="46" cy="30" r="2" fill="#FFB84D" opacity="0.8"/>
+</svg>
